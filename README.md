@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hello
+My name is Connor LaRaia. I am a 3+1 Business Analytics & Finance Student at Elon University.
 
 <!--
 **c-laraia/c-laraia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
